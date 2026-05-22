@@ -4,6 +4,7 @@ import { parseLogContent } from '../parser/index.js';
 import { buildReport } from '../analyzer/report.js';
 
 const router = express.Router();
+
 const upload = multer({
   storage: multer.memoryStorage(),
   limits: { fileSize: 25 * 1024 * 1024 }
