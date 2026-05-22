@@ -41,7 +41,7 @@ A worse choice would have been a React-only app that parses everything in the br
 
 ## 3. One real edge case
 
-The parser handles lines with extra quoted fields that contain spaces, such as user agents and referrers. This is handled in `server/src/parser/textParser.js`, specifically where the regex captures known fields first and stores the remaining tail as `extra`.
+The parser handles lines with extra quoted fields that contain spaces, such as user agents and referrers. This is handled in `server/src/parser/textParser.js` lines 10 to 15, where the regex captures known fields first and leaves the rest of the line in the `extra` group. Line 44 then stores that tail as `extra`.
 
 Without this handling, a naive `line.split(" ")` parser would treat every word inside a quoted user agent as a separate field. That would shift indexes, corrupt the status or response-time parsing, and either produce wrong metrics or crash on real logs.
 
