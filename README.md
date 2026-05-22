@@ -1,6 +1,6 @@
-# MERN Log Analyzer
+# Log Analyzer
 
-A production-minded MERN stack log analyzer for messy server logs. It accepts uploaded log files, parses standard text lines and JSON log lines, handles malformed input safely, and presents useful on-call metrics in a React dashboard.
+A production-minded log analyzer for messy server logs. It accepts uploaded log files, parses standard text lines and JSON log lines, handles malformed input safely, and presents useful on-call metrics in a React dashboard.
 
 ## What it analyzes
 
