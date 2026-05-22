@@ -1,4 +1,5 @@
 import { UploadCloud } from 'lucide-react';
+import React from 'react';
 
 export function UploadPanel({ onFile, loading, error }) {
   return (

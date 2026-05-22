@@ -86,6 +86,4 @@ ANSWERS.md              Assessment answers
 README.md               Run instructions
 ```
 
-## Notes for reviewers
-
-The parser is intentionally defensive. It tries JSON first, then text formats. Bad lines are counted and sampled instead of crashing the process. Extra fields after the known log fields are preserved as metadata so user agents and referrers do not break parsing.
+![Log Analyzer](./screenshots/main.png)

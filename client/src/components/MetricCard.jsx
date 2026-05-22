@@ -1,3 +1,4 @@
+import React from 'react';
 export function MetricCard({ label, value, helper }) {
   return (
     <div className="rounded-2xl bg-white p-5 shadow-soft border border-slate-100">
